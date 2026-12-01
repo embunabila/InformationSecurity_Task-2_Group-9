@@ -8,7 +8,7 @@
 |---:|---|---|
 | 1 | Adelia Tanalina Yumna | 5025241078 |
 | 2 | Almira Nayla Felisitha | 5025241014 |
-| 3 | Embun Nabila Azzahra Rasendrya | 5025241009 |
+| 3 | Embun Nabila Rasendriya Az Zahra | 5025241009 |
 | 4 | Nuha Usama Okbah | 5025241005 |
 
 **Lecturer:** Dr. Baskoro Adi Pratomo, S.Kom., M.Kom., Ph.D.
